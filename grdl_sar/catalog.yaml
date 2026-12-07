@@ -2,9 +2,56 @@ catalog_meta:
   format_version: 1
   package: grdl-sar
   package_version: 0.1.0
-  next_id: 51
+  next_id: 52
 artifacts:
 - id: 1
+  name: GDM
+  version: 1.0.0
+  artifact_type: grdl_processor
+  description: Generalized Density Mapping with graze/slope-aware cutoffs.
+  author: geoint.org
+  license: MIT
+  pypi_package: grdl-sar
+  conda_package: grdl-sar
+  conda_channel: conda-forge
+  processor_class: grdl_sar.contrast.gdm.GDM
+  processor_version: 1.0.0
+  processor_type: transform
+  yaml_definition: null
+  python_dsl: null
+  tags:
+    modalities:
+    - SAR
+    category:
+    - enhance
+  requires_global_pass: false
+  alternatives: []
+  param_schema:
+    $schema: https://json-schema.org/draft/2020-12/schema
+    type: object
+    properties:
+      graze_deg:
+        type: number
+        description: Graze angle in degrees
+        minimum: 0.0
+        maximum: 90.0
+        default: 30.0
+      slope_deg:
+        type: number
+        description: Slope angle in degrees
+        minimum: -90.0
+        maximum: 90.0
+        default: 0.0
+      weighting:
+        type: string
+        description: Taper weighting (uniform|taylor)
+        default: uniform
+    additionalProperties: false
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 2
   name: DegreeOfPolarization
   version: 1.0.0
   artifact_type: grdl_processor
@@ -35,7 +82,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 2
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 3
   name: CompactPolDegreeOfPolarization
   version: 1.1.0
   artifact_type: grdl_processor
@@ -79,7 +130,11 @@ artifacts:
         maximum: 90.0
         default: 0.0
     additionalProperties: false
-- id: 3
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 4
   name: DegreeOfPolarizationDP
   version: 1.1.0
   artifact_type: grdl_processor
@@ -110,7 +165,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 4
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 5
   name: DualPolRadarBuiltUpIndex
   version: 1.0.0
   artifact_type: grdl_processor
@@ -141,7 +200,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 5
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 6
   name: DualPolRadarSurfaceIndex
   version: 1.0.0
   artifact_type: grdl_processor
@@ -172,7 +235,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 6
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 7
   name: FreemanDurden3C
   version: 1.0.0
   artifact_type: grdl_processor
@@ -203,7 +270,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 7
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 8
   name: FullPolHAalpha
   version: 1.0.0
   artifact_type: grdl_processor
@@ -234,7 +305,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 8
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 9
   name: DualPolHAlpha
   version: 1.0.0
   artifact_type: grdl_processor
@@ -265,7 +340,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 9
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 10
   name: CompactPolMChi
   version: 1.1.0
   artifact_type: grdl_processor
@@ -308,7 +387,11 @@ artifacts:
         maximum: 90.0
         default: 0.0
     additionalProperties: false
-- id: 10
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 11
   name: CompactPolMDelta
   version: 1.1.0
   artifact_type: grdl_processor
@@ -351,7 +434,11 @@ artifacts:
         maximum: 90.0
         default: 0.0
     additionalProperties: false
-- id: 11
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 12
   name: ModelFree3C
   version: 1.0.0
   artifact_type: grdl_processor
@@ -382,7 +469,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 12
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 13
   name: ModelFree4C
   version: 1.0.0
   artifact_type: grdl_processor
@@ -413,7 +504,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 13
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 14
   name: CompactPolModelFree3C
   version: 1.1.0
   artifact_type: grdl_processor
@@ -456,7 +551,11 @@ artifacts:
         maximum: 90.0
         default: 0.0
     additionalProperties: false
-- id: 14
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 15
   name: ModelFree3CD
   version: 1.0.0
   artifact_type: grdl_processor
@@ -487,7 +586,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 15
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 16
   name: NeumannDecomposition
   version: 1.0.0
   artifact_type: grdl_processor
@@ -518,7 +621,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 16
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 17
   name: PauliDecomposition
   version: 0.2.0
   artifact_type: grdl_processor
@@ -549,7 +656,11 @@ artifacts:
         maximum: 31
         default: 1
     additionalProperties: false
-- id: 17
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 18
   name: CoherencyMatrix
   version: 0.2.0
   artifact_type: grdl_processor
@@ -582,7 +693,11 @@ artifacts:
         maximum: 63
         default: 1
     additionalProperties: false
-- id: 18
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 19
   name: CovarianceMatrix
   version: 0.2.0
   artifact_type: grdl_processor
@@ -615,7 +730,11 @@ artifacts:
         maximum: 63
         default: 1
     additionalProperties: false
-- id: 19
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 20
   name: KennaughMatrix
   version: 0.1.1
   artifact_type: grdl_processor
@@ -648,7 +767,11 @@ artifacts:
         maximum: 63
         default: 1
     additionalProperties: false
-- id: 20
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 21
   name: StokesVector
   version: 0.2.0
   artifact_type: grdl_processor
@@ -681,7 +804,11 @@ artifacts:
         maximum: 63
         default: 1
     additionalProperties: false
-- id: 21
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 22
   name: PraksParameters
   version: 1.0.0
   artifact_type: grdl_processor
@@ -712,7 +839,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 22
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 23
   name: CompactPolSOmega
   version: 1.1.0
   artifact_type: grdl_processor
@@ -755,7 +886,11 @@ artifacts:
         maximum: 90.0
         default: 0.0
     additionalProperties: false
-- id: 23
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 24
   name: ScatteringPowerDP
   version: 1.0.0
   artifact_type: grdl_processor
@@ -792,7 +927,11 @@ artifacts:
         maximum: 2
         default: 1
     additionalProperties: false
-- id: 24
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 25
   name: ShannonEntropy
   version: 1.0.0
   artifact_type: grdl_processor
@@ -823,7 +962,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 25
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 26
   name: ShannonEntropyDP
   version: 1.0.0
   artifact_type: grdl_processor
@@ -854,7 +997,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 26
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 27
   name: TouziDecomposition
   version: 1.0.0
   artifact_type: grdl_processor
@@ -885,7 +1032,11 @@ artifacts:
         maximum: 31
         default: 7
     additionalProperties: false
-- id: 27
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 28
   name: Yamaguchi4C
   version: 1.0.0
   artifact_type: grdl_processor
@@ -925,7 +1076,11 @@ artifacts:
         - y4s
         default: y4o
     additionalProperties: false
-- id: 28
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 29
   name: CACFARDetector
   version: 1.0.0
   artifact_type: grdl_processor
@@ -985,7 +1140,11 @@ artifacts:
         - exponential
         default: gaussian
     additionalProperties: false
-- id: 29
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 30
   name: GOCFARDetector
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1045,7 +1204,11 @@ artifacts:
         - exponential
         default: gaussian
     additionalProperties: false
-- id: 30
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 31
   name: OSCFARDetector
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1111,7 +1274,11 @@ artifacts:
         maximum: 99.0
         default: 75.0
     additionalProperties: false
-- id: 31
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 32
   name: SOCFARDetector
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1171,7 +1338,11 @@ artifacts:
         - exponential
         default: gaussian
     additionalProperties: false
-- id: 32
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 33
   name: EnhancedLeeFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1214,7 +1385,11 @@ artifacts:
         minimum: 0.0
         default: 1.0
     additionalProperties: false
-- id: 33
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 34
   name: IDANFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1264,7 +1439,11 @@ artifacts:
         maximum: 1.0
         default: 0.5
     additionalProperties: false
-- id: 34
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 35
   name: LeeSigmaFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1314,7 +1493,11 @@ artifacts:
         maximum: 9801
         default: 1
     additionalProperties: false
-- id: 35
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 36
   name: PhaseGradientFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1364,7 +1547,11 @@ artifacts:
         - wrap
         default: reflect
     additionalProperties: false
-- id: 36
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 37
   name: RefinedLeeFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1402,7 +1589,11 @@ artifacts:
         minimum: 0.0
         default: 1.0
     additionalProperties: false
-- id: 37
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 38
   name: BoxcarFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1437,7 +1628,11 @@ artifacts:
         maximum: 31
         default: 3
     additionalProperties: false
-- id: 38
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 39
   name: FrostFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1476,7 +1671,11 @@ artifacts:
         maximum: 10.0
         default: 2.0
     additionalProperties: false
-- id: 39
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 40
   name: KuanFilter
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1515,7 +1714,11 @@ artifacts:
         maximum: 64
         default: 1
     additionalProperties: false
-- id: 40
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 41
   name: ComplexLeeFilter
   version: 2.0.0
   artifact_type: grdl_processor
@@ -1553,7 +1756,11 @@ artifacts:
         minimum: 0.0
         default: 0.0
     additionalProperties: false
-- id: 41
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 42
   name: LeeFilter
   version: 2.0.0
   artifact_type: grdl_processor
@@ -1591,7 +1798,11 @@ artifacts:
         minimum: 0.0
         default: 0.0
     additionalProperties: false
-- id: 42
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 43
   name: WishartFilter
   version: 2.0.0
   artifact_type: grdl_processor
@@ -1641,7 +1852,11 @@ artifacts:
         maximum: 1.0
         default: 0.1
     additionalProperties: false
-- id: 43
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 44
   name: FastBackProjection
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1668,7 +1883,11 @@ artifacts:
     type: object
     properties: {}
     additionalProperties: false
-- id: 44
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 45
   name: PolarFormatAlgorithm
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1695,7 +1914,11 @@ artifacts:
     type: object
     properties: {}
     additionalProperties: false
-- id: 45
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 46
   name: RangeDopplerAlgorithm
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1722,7 +1945,11 @@ artifacts:
     type: object
     properties: {}
     additionalProperties: false
-- id: 46
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 47
   name: StripmapPFA
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1749,7 +1976,11 @@ artifacts:
     type: object
     properties: {}
     additionalProperties: false
-- id: 47
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 48
   name: CSIProcessor
   version: 0.2.0
   artifact_type: grdl_processor
@@ -1818,7 +2049,11 @@ artifacts:
         maximum: 0.0
         default: -60.0
     additionalProperties: false
-- id: 48
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 49
   name: DominanceFeatures
   version: 1.0.0
   artifact_type: grdl_processor
@@ -1867,7 +2102,11 @@ artifacts:
         maximum: 32
         default: 3
     additionalProperties: false
-- id: 49
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 50
   name: MultilookDecomposition
   version: 0.1.0
   artifact_type: grdl_processor
@@ -1913,7 +2152,11 @@ artifacts:
         description: Remove apodization before splitting
         default: true
     additionalProperties: false
-- id: 50
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
+- id: 51
   name: SublookDecomposition
   version: 0.1.0
   artifact_type: grdl_processor
@@ -1960,4 +2203,8 @@ artifacts:
         type: boolean
         description: Center the phase history (DeltaKCOA) before cutting
     additionalProperties: false
+  input_type: null
+  output_type: null
+  output_ports: null
+  kwarg_inputs: null
 remote_versions: []

@@ -15,6 +15,7 @@ See LICENSE file for full text.
 
 from pathlib import Path
 
+from grdl_sar.contrast import GDM
 from grdl_sar.decomposition import (
     CoherencyMatrix,
     CompactPolDecompositionBase,
@@ -97,6 +98,8 @@ def get_catalog_path() -> Path:
 __all__ = [
     "__version__",
     "get_catalog_path",
+    # Contrast
+    "GDM",
     # Filters
     "SARFilter",
     "LeeFilter",

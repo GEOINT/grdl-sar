@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "grdl-sar"
-version = "0.1.0"
+version = "0.2.0"
 description = "GEOINT Rapid Development Library SAR, PolSAR & Image Formation Component Catalog"
 readme = "README.md"
 license = {text = "MIT"}
@@ -28,7 +28,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
-    "grdl>=0.8.1",
+    "grdl>=0.9.0",
     "numpy>=2.0.0",
     "scipy>=1.11.0",
 ]

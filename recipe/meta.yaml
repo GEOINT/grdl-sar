@@ -1,0 +1,47 @@
+{% set name = "grdl-sar" %}
+{% set version = "0.1.0" %}
+
+package:
+  name: {{ name|lower }}
+  version: {{ version }}
+
+source:
+  path: ..
+
+build:
+  number: 0
+  noarch: python
+  script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
+
+requirements:
+  host:
+    - python >=3.11
+    - pip
+    - setuptools >=68.0
+    - wheel
+  run:
+    - python >=3.11
+    - grdl >=0.8.1
+    - numpy >=2.0.0
+    - scipy >=1.11.0
+
+test:
+  imports:
+    - grdl_sar
+  requires:
+    - pip
+  commands:
+    - pip check
+
+about:
+  home: https://github.com/GEOINT/grdl-sar
+  license: MIT
+  license_family: MIT
+  license_file: LICENSE
+  summary: GEOINT Rapid Development Library SAR, PolSAR & Image Formation Component Catalog
+  dev_url: https://github.com/GEOINT/grdl-sar
+
+extra:
+  recipe-maintainers:
+    - geoint
+

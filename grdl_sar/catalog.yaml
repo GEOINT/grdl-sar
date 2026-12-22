@@ -1804,7 +1804,7 @@ artifacts:
   kwarg_inputs: null
 - id: 43
   name: WishartFilter
-  version: 2.0.0
+  version: 2.0.2
   artifact_type: grdl_processor
   description: Adaptive Wishart-distance averaging of C2/T2/C3/T3/C4/T4 matrices.
   author: geoint.org
@@ -1813,7 +1813,7 @@ artifacts:
   conda_package: grdl-sar
   conda_channel: conda-forge
   processor_class: grdl_sar.filters.wishart.WishartFilter
-  processor_version: 2.0.0
+  processor_version: 2.0.2
   processor_type: transform
   yaml_definition: null
   python_dsl: null
@@ -1845,12 +1845,6 @@ artifacts:
         minimum: 0.5
         maximum: 10.0
         default: 3.0
-      min_weight_sum:
-        type: number
-        description: Minimum weight sum to apply filter
-        minimum: 0.0
-        maximum: 1.0
-        default: 0.1
     additionalProperties: false
   input_type: null
   output_type: null
